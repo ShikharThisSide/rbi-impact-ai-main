@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rbi-impact-ai.lovable.app/sitemap.xml

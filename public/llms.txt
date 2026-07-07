@@ -1,0 +1,9 @@
+# RBI Impact AI
+
+> Predict the impact of every RBI Monetary Policy Committee decision across Indian sectors with AI-powered What If scenarios.
+
+RBI Impact AI lets analysts and investors model hypothetical changes to the repo rate, CRR, SLR, and policy stance, then receive sector-level impact analysis, macro outlooks, key risks, and an executive summary.
+
+## Pages
+
+- [Home](/): Live RBI policy snapshot, sector selector, What If simulator, and AI-generated impact report.
